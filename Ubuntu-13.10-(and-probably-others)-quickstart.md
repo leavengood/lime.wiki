@@ -15,7 +15,7 @@ and restart a new console.
 ```
 Run the following to get the dependencies for developing lime:
 ```
-echo 'yes' | sudo add-apt-repository ppa:fkrull/deadsnakes
+echo 'yes' | sudo add-apt-repository ppa:deadsnakes
 sudo apt-get update -qq
 sudo apt-get install -qq libonig-dev mercurial python3.3 python3.3-dev git
 sudo wget https://github.com/limetext/rubex/blob/master/oniguruma.pc /usr/lib/pkgconfig
