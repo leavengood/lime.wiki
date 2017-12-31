@@ -56,7 +56,7 @@ export PKG_CONFIG_PATH=$GOPATH/src/github.com/limetext/rubex
 #### Package python3.4 was not found in the pkg-config search path.
 On Ubuntu: 
 ```
-sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo add-apt-repository ppa:deadsnakes
 sudo apt-get update
 sudo apt-get install python3.4 python3.4-dev
 ```
